@@ -1,0 +1,17 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Test caches
+.pytest_cache/
+
+# Runtime high-score data (generated while playing)
+high_scores.json
+
+# Virtual environments
+.venv/
+venv/
+
+# Editor folders
+.vscode/
+.idea/
